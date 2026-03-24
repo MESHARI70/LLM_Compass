@@ -1,0 +1,326 @@
+Build a production-ready full-stack web application called:
+
+"LLM Compass"
+
+========================================
+🎯 CORE IDEA
+========================================
+LLM Compass is a smart recommendation platform that helps users choose the best local LLM based on:
+
+1. Their hardware specifications (Laptop or Desktop)
+2. Their interests and use cases
+
+The system must be:
+- Fast
+- Accurate
+- Visually intuitive
+- Scalable
+- Continuously updated
+
+========================================
+🧱 SYSTEM ARCHITECTURE
+========================================
+
+Frontend:
+- React (preferred) or HTML/CSS/JS
+- Tailwind CSS
+- Dark Mode (IDE style like PyCharm/GitHub)
+
+Backend:
+- Python (FastAPI preferred over Flask)
+- REST API
+
+Database:
+- JSON (MVP)
+- Structured for future PostgreSQL migration
+
+AI Layer:
+- External API (e.g., OpenAI / Groq)
+- Used ONLY for final reasoning & explanation
+
+========================================
+🖥️ USER FLOW
+========================================
+
+STEP 1: Device Selection
+
+UI:
+- Two large cards:
+  - Laptop
+  - Desktop PC
+
+----------------------------------------
+
+STEP 2A: Laptop Flow
+
+- Search input with autocomplete
+- Match user input with laptops database (JSON)
+- Return:
+  - CPU
+  - GPU
+  - RAM
+  - VRAM (if available)
+
+If multiple matches:
+→ Show selectable list
+
+----------------------------------------
+
+STEP 2B: Desktop Flow
+
+Visual-first UI:
+
+CPU Selection:
+- Two cards:
+  - AMD
+  - Intel
+- Then dropdown list of CPUs
+
+GPU Selection:
+- Two cards:
+  - NVIDIA
+  - AMD
+- Then dropdown list
+
+RAM:
+- Input:
+  - Size (GB)
+  - Speed (MHz)
+
+----------------------------------------
+
+STEP 3: Device Summary
+
+Show a clean summary card:
+- CPU
+- GPU
+- RAM
+- VRAM
+
+Button:
+→ Continue
+
+----------------------------------------
+
+STEP 4: Interests Selection
+
+UI:
+- Card-based multi-select (checkbox style)
+
+Categories:
+- Coding
+- Chat / General Use
+- Translation
+- Arabic Language Support
+- English Language Support
+- Education
+- File Analysis (PDFs)
+- Speed Priority
+- Accuracy Priority
+
+Rules:
+- Must select at least ONE
+- "Analyze" button disabled until valid
+
+----------------------------------------
+
+STEP 5: HYBRID RECOMMENDATION ENGINE (CRITICAL)
+
+DO NOT rely only on AI.
+
+Use 2-stage system:
+
+----------------------------------------
+Stage 1: Filtering (Backend Logic)
+----------------------------------------
+
+Filter models based on hardware:
+
+- Remove models requiring:
+  - VRAM > user VRAM
+  - RAM > user RAM
+
+- Keep only:
+  - Models ≤ 70B
+  - Popular / high-download models
+
+Limit result:
+→ Top 20–30 candidates ONLY
+
+----------------------------------------
+Stage 2: AI Analysis
+----------------------------------------
+
+Send filtered models + user data to AI API.
+
+Prompt:
+
+"You are an expert in local LLM recommendation.
+
+User device:
+[insert specs]
+
+User interests:
+[insert interests]
+
+Available models:
+[insert filtered models]
+
+Tasks:
+1. Select best 3 models
+2. Assign compatibility score (0–100)
+3. Explain WHY each model fits
+4. Be realistic about hardware limits
+
+Return JSON only."
+
+----------------------------------------
+
+STEP 6: RESULTS PAGE
+
+Display:
+
+For each model:
+- Name
+- Score (0–100%)
+- Key strengths
+- Explanation
+- Requirements
+- Button:
+  → "Run with Ollama"
+  → "View on HuggingFace"
+
+Also show:
+- Estimated performance:
+  - Fast / Medium / Slow
+- Warning if hardware is weak
+
+----------------------------------------
+
+========================================
+📦 DATABASE DESIGN
+========================================
+
+models.json:
+
+{
+  "name": "Llama 3 8B",
+  "size_b": 8,
+  "ram_required": 16,
+  "vram_required": 6,
+  "languages": ["EN", "AR"],
+  "strengths": ["coding", "chat"],
+  "source": "huggingface",
+  "download_url": "",
+  "scores": {
+    "coding": 9,
+    "arabic": 7,
+    "speed": 8
+  }
+}
+
+laptops.json:
+- Popular laptops (last 10–15 years)
+- CPU / GPU / RAM / VRAM
+
+----------------------------------------
+
+========================================
+🔄 AUTO UPDATE SYSTEM (VERY IMPORTANT)
+========================================
+
+Create Python script:
+scripts/update_models.py
+
+Responsibilities:
+1. Fetch models from:
+   - HuggingFace API
+   - Ollama models list
+
+2. Extract:
+   - model name
+   - size (detect from name if needed)
+   - tags (coding, arabic, etc.)
+
+3. Filter:
+   - Remove duplicates
+   - Remove irrelevant models
+   - Keep popular ones
+
+4. Save:
+→ data/models.json
+
+----------------------------------------
+
+========================================
+⚙️ GITHUB AUTOMATION (CRON JOB)
+========================================
+
+Create:
+.github/workflows/update-models.yml
+
+Run:
+- Weekly (Sunday or Monday)
+
+Steps:
+- Install Python
+- Run update script
+- Commit changes automatically
+
+----------------------------------------
+
+========================================
+🎨 UI / UX REQUIREMENTS
+========================================
+
+Design:
+- Dark mode (#1e1e1e background)
+- Soft borders
+- Clean cards
+- Inter font
+
+Layout:
+- Sidebar (progress steps)
+- Main panel (questions)
+- Bottom panel (summary)
+
+Interactions:
+- Smooth transitions
+- Hover effects
+- Disabled buttons until valid input
+
+----------------------------------------
+
+========================================
+🚀 ADVANCED FEATURES (OPTIONAL)
+========================================
+
+- Model comparison table
+- Estimated tokens/sec
+- Copy command for Ollama
+- Beginner / Advanced mode
+- Community ratings (future)
+
+----------------------------------------
+
+========================================
+⚠️ PERFORMANCE RULES
+========================================
+
+- API response < 3 seconds
+- UI fast and responsive
+- Do NOT send large datasets to AI
+- Always filter first
+
+----------------------------------------
+
+========================================
+🎯 FINAL GOAL
+========================================
+
+Build a clean, scalable, intelligent system that:
+- Feels like a professional developer tool
+- Gives accurate recommendations
+- Updates automatically
+- Requires minimal manual input
+

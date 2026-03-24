@@ -1,0 +1,349 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: hardware
+    description: Hardware lookup operations
+  - name: analyze
+    description: LLM recommendation operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /hardware/laptop-search:
+    get:
+      operationId: searchLaptops
+      tags: [hardware]
+      summary: Search laptops by name
+      parameters:
+        - in: query
+          name: q
+          required: true
+          schema:
+            type: string
+          description: Search query string
+      responses:
+        "200":
+          description: List of matching laptops
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Laptop"
+
+  /hardware/desktop-cpus:
+    get:
+      operationId: getDesktopCpus
+      tags: [hardware]
+      summary: Get list of desktop CPUs grouped by brand
+      responses:
+        "200":
+          description: CPU list grouped by brand
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CpuList"
+
+  /hardware/desktop-gpus:
+    get:
+      operationId: getDesktopGpus
+      tags: [hardware]
+      summary: Get list of desktop GPUs grouped by brand
+      responses:
+        "200":
+          description: GPU list grouped by brand
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/GpuList"
+
+  /hardware/session:
+    get:
+      operationId: getHardwareSession
+      tags: [hardware]
+      summary: Retrieve the saved hardware session
+      responses:
+        "200":
+          description: Current hardware session (may be empty if none saved)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HardwareSession"
+    put:
+      operationId: saveHardwareSession
+      tags: [hardware]
+      summary: Save the current hardware specs to the session
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/HardwareSpecs"
+      responses:
+        "200":
+          description: Session saved successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HardwareSession"
+    delete:
+      operationId: clearHardwareSession
+      tags: [hardware]
+      summary: Clear the saved hardware session
+      responses:
+        "200":
+          description: Session cleared
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HardwareSession"
+
+  /analyze:
+    post:
+      operationId: analyzeHardware
+      tags: [analyze]
+      summary: Analyze hardware and interests, return top LLM recommendations
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AnalyzeRequest"
+      responses:
+        "200":
+          description: Top LLM recommendations
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AnalyzeResponse"
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    Laptop:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        cpu:
+          type: string
+        cpu_brand:
+          type: string
+        gpu:
+          type: string
+        gpu_brand:
+          type: string
+        ram_gb:
+          type: number
+        vram_gb:
+          type: number
+        year:
+          type: number
+      required:
+        - id
+        - name
+        - cpu
+        - cpu_brand
+        - gpu
+        - gpu_brand
+        - ram_gb
+        - vram_gb
+        - year
+
+    CpuEntry:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        brand:
+          type: string
+        cores:
+          type: number
+      required:
+        - id
+        - name
+        - brand
+        - cores
+
+    CpuList:
+      type: object
+      properties:
+        amd:
+          type: array
+          items:
+            $ref: "#/components/schemas/CpuEntry"
+        intel:
+          type: array
+          items:
+            $ref: "#/components/schemas/CpuEntry"
+      required:
+        - amd
+        - intel
+
+    GpuEntry:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        brand:
+          type: string
+        vram_gb:
+          type: number
+      required:
+        - id
+        - name
+        - brand
+        - vram_gb
+
+    GpuList:
+      type: object
+      properties:
+        nvidia:
+          type: array
+          items:
+            $ref: "#/components/schemas/GpuEntry"
+        amd:
+          type: array
+          items:
+            $ref: "#/components/schemas/GpuEntry"
+      required:
+        - nvidia
+        - amd
+
+    HardwareSpecs:
+      type: object
+      properties:
+        device_type:
+          type: string
+          enum: [laptop, desktop]
+        cpu:
+          type: string
+        cpu_brand:
+          type: string
+        gpu:
+          type: string
+        gpu_brand:
+          type: string
+        ram_gb:
+          type: number
+        vram_gb:
+          type: number
+      required:
+        - device_type
+        - cpu
+        - cpu_brand
+        - gpu
+        - gpu_brand
+        - ram_gb
+        - vram_gb
+
+    AnalyzeRequest:
+      type: object
+      properties:
+        hardware:
+          $ref: "#/components/schemas/HardwareSpecs"
+        interests:
+          type: array
+          items:
+            type: string
+      required:
+        - hardware
+        - interests
+
+    ModelRecommendation:
+      type: object
+      properties:
+        name:
+          type: string
+        score:
+          type: number
+        key_strengths:
+          type: array
+          items:
+            type: string
+        explanation:
+          type: string
+        requirements:
+          type: object
+          properties:
+            ram_gb:
+              type: number
+            vram_gb:
+              type: number
+          required:
+            - ram_gb
+            - vram_gb
+        performance_estimate:
+          type: string
+          enum: [Fast, Medium, Slow]
+        ollama_command:
+          type: string
+        huggingface_url:
+          type: string
+        hardware_warning:
+          type: string
+          nullable: true
+      required:
+        - name
+        - score
+        - key_strengths
+        - explanation
+        - requirements
+        - performance_estimate
+        - ollama_command
+        - huggingface_url
+
+    HardwareSession:
+      type: object
+      properties:
+        hardware:
+          $ref: "#/components/schemas/HardwareSpecs"
+          nullable: true
+      required:
+        - hardware
+
+    AnalyzeResponse:
+      type: object
+      properties:
+        recommendations:
+          type: array
+          items:
+            $ref: "#/components/schemas/ModelRecommendation"
+        hardware_summary:
+          type: string
+      required:
+        - recommendations
+        - hardware_summary

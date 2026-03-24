@@ -1,0 +1,3852 @@
+{
+  "intel": [
+    {
+      "id": "intel-core-i3-2100",
+      "name": "Intel Core i3-2100",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-2120",
+      "name": "Intel Core i3-2120",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-2130",
+      "name": "Intel Core i3-2130",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-2300",
+      "name": "Intel Core i5-2300",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-2400",
+      "name": "Intel Core i5-2400",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-2500",
+      "name": "Intel Core i5-2500",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-2500k",
+      "name": "Intel Core i5-2500K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-2550k",
+      "name": "Intel Core i5-2550K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-2600",
+      "name": "Intel Core i7-2600",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-2600k",
+      "name": "Intel Core i7-2600K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-2700k",
+      "name": "Intel Core i7-2700K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-3220",
+      "name": "Intel Core i3-3220",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-3240",
+      "name": "Intel Core i3-3240",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-3250",
+      "name": "Intel Core i3-3250",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-3330",
+      "name": "Intel Core i5-3330",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-3450",
+      "name": "Intel Core i5-3450",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-3470",
+      "name": "Intel Core i5-3470",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-3570",
+      "name": "Intel Core i5-3570",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-3570k",
+      "name": "Intel Core i5-3570K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3770",
+      "name": "Intel Core i7-3770",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3770k",
+      "name": "Intel Core i7-3770K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3820",
+      "name": "Intel Core i7-3820",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3930k",
+      "name": "Intel Core i7-3930K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3960x",
+      "name": "Intel Core i7-3960X",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-4130",
+      "name": "Intel Core i3-4130",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-4150",
+      "name": "Intel Core i3-4150",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-4160",
+      "name": "Intel Core i3-4160",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-4170",
+      "name": "Intel Core i3-4170",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4430",
+      "name": "Intel Core i5-4430",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4460",
+      "name": "Intel Core i5-4460",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4570",
+      "name": "Intel Core i5-4570",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4590",
+      "name": "Intel Core i5-4590",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4670",
+      "name": "Intel Core i5-4670",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4670k",
+      "name": "Intel Core i5-4670K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-4690k",
+      "name": "Intel Core i5-4690K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4770",
+      "name": "Intel Core i7-4770",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4770k",
+      "name": "Intel Core i7-4770K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4790",
+      "name": "Intel Core i7-4790",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4790k",
+      "name": "Intel Core i7-4790K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4820k",
+      "name": "Intel Core i7-4820K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4930k",
+      "name": "Intel Core i7-4930K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-5010u",
+      "name": "Intel Core i3-5010U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-5005u",
+      "name": "Intel Core i3-5005U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-5200u",
+      "name": "Intel Core i5-5200U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-5300u",
+      "name": "Intel Core i5-5300U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-5500u",
+      "name": "Intel Core i5-5500U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-5675c",
+      "name": "Intel Core i5-5675C",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-5500u",
+      "name": "Intel Core i7-5500U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-5600u",
+      "name": "Intel Core i7-5600U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-5700hq",
+      "name": "Intel Core i7-5700HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-5775c",
+      "name": "Intel Core i7-5775C",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-6100",
+      "name": "Intel Core i3-6100",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-6300",
+      "name": "Intel Core i3-6300",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-6320",
+      "name": "Intel Core i3-6320",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-6400",
+      "name": "Intel Core i5-6400",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-6500",
+      "name": "Intel Core i5-6500",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-6600",
+      "name": "Intel Core i5-6600",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-6600k",
+      "name": "Intel Core i5-6600K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6700",
+      "name": "Intel Core i7-6700",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6700k",
+      "name": "Intel Core i7-6700K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6800k",
+      "name": "Intel Core i7-6800K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6850k",
+      "name": "Intel Core i7-6850K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6900k",
+      "name": "Intel Core i7-6900K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6950x",
+      "name": "Intel Core i7-6950X",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-7100",
+      "name": "Intel Core i3-7100",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-7300",
+      "name": "Intel Core i3-7300",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-7350k",
+      "name": "Intel Core i3-7350K",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-7400",
+      "name": "Intel Core i5-7400",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-7500",
+      "name": "Intel Core i5-7500",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-7600",
+      "name": "Intel Core i5-7600",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-7600k",
+      "name": "Intel Core i5-7600K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7700",
+      "name": "Intel Core i7-7700",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7700k",
+      "name": "Intel Core i7-7700K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7820x",
+      "name": "Intel Core i7-7820X",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7900x",
+      "name": "Intel Core i7-7900X",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7920x",
+      "name": "Intel Core i7-7920X",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-8100",
+      "name": "Intel Core i3-8100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-8300",
+      "name": "Intel Core i3-8300",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-8350k",
+      "name": "Intel Core i3-8350K",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-8400",
+      "name": "Intel Core i5-8400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-8500",
+      "name": "Intel Core i5-8500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-8600",
+      "name": "Intel Core i5-8600",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-8600k",
+      "name": "Intel Core i5-8600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-8700",
+      "name": "Intel Core i7-8700",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-8700k",
+      "name": "Intel Core i7-8700K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-7900x",
+      "name": "Intel Core i9-7900X",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-7920x",
+      "name": "Intel Core i9-7920X",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-7940x",
+      "name": "Intel Core i9-7940X",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-7960x",
+      "name": "Intel Core i9-7960X",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-9100",
+      "name": "Intel Core i3-9100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-9100f",
+      "name": "Intel Core i3-9100F",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-9300",
+      "name": "Intel Core i3-9300",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-9400",
+      "name": "Intel Core i5-9400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-9400f",
+      "name": "Intel Core i5-9400F",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-9500",
+      "name": "Intel Core i5-9500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-9600k",
+      "name": "Intel Core i5-9600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-9700",
+      "name": "Intel Core i7-9700",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-9700k",
+      "name": "Intel Core i7-9700K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-9700f",
+      "name": "Intel Core i7-9700F",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-9900",
+      "name": "Intel Core i9-9900",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-9900k",
+      "name": "Intel Core i9-9900K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-9900kf",
+      "name": "Intel Core i9-9900KF",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-9900ks",
+      "name": "Intel Core i9-9900KS",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-10100",
+      "name": "Intel Core i3-10100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-10100f",
+      "name": "Intel Core i3-10100F",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-10300",
+      "name": "Intel Core i3-10300",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-10320",
+      "name": "Intel Core i3-10320",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-10400",
+      "name": "Intel Core i5-10400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-10400f",
+      "name": "Intel Core i5-10400F",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-10500",
+      "name": "Intel Core i5-10500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-10600k",
+      "name": "Intel Core i5-10600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-10600kf",
+      "name": "Intel Core i5-10600KF",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-10700",
+      "name": "Intel Core i7-10700",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-10700k",
+      "name": "Intel Core i7-10700K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-10700f",
+      "name": "Intel Core i7-10700F",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-10850k",
+      "name": "Intel Core i9-10850K",
+      "brand": "intel",
+      "cores": 10,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-10900",
+      "name": "Intel Core i9-10900",
+      "brand": "intel",
+      "cores": 10,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-10900k",
+      "name": "Intel Core i9-10900K",
+      "brand": "intel",
+      "cores": 10,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-10900kf",
+      "name": "Intel Core i9-10900KF",
+      "brand": "intel",
+      "cores": 10,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-11100",
+      "name": "Intel Core i3-11100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-11100f",
+      "name": "Intel Core i3-11100F",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-11300h",
+      "name": "Intel Core i3-11300H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-11400",
+      "name": "Intel Core i5-11400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-11400f",
+      "name": "Intel Core i5-11400F",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-11500",
+      "name": "Intel Core i5-11500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-11600k",
+      "name": "Intel Core i5-11600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-11600kf",
+      "name": "Intel Core i5-11600KF",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-11700",
+      "name": "Intel Core i7-11700",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-11700k",
+      "name": "Intel Core i7-11700K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-11700f",
+      "name": "Intel Core i7-11700F",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-11800h",
+      "name": "Intel Core i7-11800H",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-11900",
+      "name": "Intel Core i9-11900",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-11900k",
+      "name": "Intel Core i9-11900K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-11900kf",
+      "name": "Intel Core i9-11900KF",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-11900h",
+      "name": "Intel Core i9-11900H",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-12100",
+      "name": "Intel Core i3-12100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-12100f",
+      "name": "Intel Core i3-12100F",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-12300",
+      "name": "Intel Core i3-12300",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-12300h",
+      "name": "Intel Core i3-12300H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-12400",
+      "name": "Intel Core i5-12400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-12400f",
+      "name": "Intel Core i5-12400F",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-12500",
+      "name": "Intel Core i5-12500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-12600k",
+      "name": "Intel Core i5-12600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-12600kf",
+      "name": "Intel Core i5-12600KF",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-12600h",
+      "name": "Intel Core i5-12600H",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-12700",
+      "name": "Intel Core i7-12700",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-12700k",
+      "name": "Intel Core i7-12700K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-12700f",
+      "name": "Intel Core i7-12700F",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-12700h",
+      "name": "Intel Core i7-12700H",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-12900",
+      "name": "Intel Core i9-12900",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-12900k",
+      "name": "Intel Core i9-12900K",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-12900kf",
+      "name": "Intel Core i9-12900KF",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-12900h",
+      "name": "Intel Core i9-12900H",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-12900hx",
+      "name": "Intel Core i9-12900HX",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 12,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-13100",
+      "name": "Intel Core i3-13100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-13100f",
+      "name": "Intel Core i3-13100F",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-13300h",
+      "name": "Intel Core i3-13300H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-13400",
+      "name": "Intel Core i5-13400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-13400f",
+      "name": "Intel Core i5-13400F",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-13500",
+      "name": "Intel Core i5-13500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-13600k",
+      "name": "Intel Core i5-13600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-13600kf",
+      "name": "Intel Core i5-13600KF",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-13600h",
+      "name": "Intel Core i5-13600H",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-13700",
+      "name": "Intel Core i7-13700",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-13700k",
+      "name": "Intel Core i7-13700K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-13700f",
+      "name": "Intel Core i7-13700F",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-13700h",
+      "name": "Intel Core i7-13700H",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-13700hx",
+      "name": "Intel Core i7-13700HX",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-13900",
+      "name": "Intel Core i9-13900",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-13900k",
+      "name": "Intel Core i9-13900K",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-13900kf",
+      "name": "Intel Core i9-13900KF",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-13900h",
+      "name": "Intel Core i9-13900H",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-13900hx",
+      "name": "Intel Core i9-13900HX",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 13,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-14100",
+      "name": "Intel Core i3-14100",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-14100f",
+      "name": "Intel Core i3-14100F",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-14400",
+      "name": "Intel Core i5-14400",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-14400f",
+      "name": "Intel Core i5-14400F",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-14500",
+      "name": "Intel Core i5-14500",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-14600k",
+      "name": "Intel Core i5-14600K",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-14600kf",
+      "name": "Intel Core i5-14600KF",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-14700",
+      "name": "Intel Core i7-14700",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-14700k",
+      "name": "Intel Core i7-14700K",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-14700f",
+      "name": "Intel Core i7-14700F",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-14700hx",
+      "name": "Intel Core i7-14700HX",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-14900",
+      "name": "Intel Core i9-14900",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-14900k",
+      "name": "Intel Core i9-14900K",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-14900kf",
+      "name": "Intel Core i9-14900KF",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i9-14900hx",
+      "name": "Intel Core i9-14900HX",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 14,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-2310m",
+      "name": "Intel Core i3-2310M",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-2330m",
+      "name": "Intel Core i3-2330M",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-2350m",
+      "name": "Intel Core i3-2350M",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-2410m",
+      "name": "Intel Core i5-2410M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-2430m",
+      "name": "Intel Core i5-2430M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-2450m",
+      "name": "Intel Core i5-2450M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-2620m",
+      "name": "Intel Core i7-2620M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-2630qm",
+      "name": "Intel Core i7-2630QM",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-2670qm",
+      "name": "Intel Core i7-2670QM",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 2,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-3110m",
+      "name": "Intel Core i3-3110M",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-3120m",
+      "name": "Intel Core i3-3120M",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-3210m",
+      "name": "Intel Core i5-3210M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-3230m",
+      "name": "Intel Core i5-3230M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-3320m",
+      "name": "Intel Core i5-3320M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-3360m",
+      "name": "Intel Core i5-3360M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-3612qm",
+      "name": "Intel Core i7-3612QM",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3632qm",
+      "name": "Intel Core i7-3632QM",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3720qm",
+      "name": "Intel Core i7-3720QM",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-3740qm",
+      "name": "Intel Core i7-3740QM",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 3,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-4000m",
+      "name": "Intel Core i3-4000M",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-4005u",
+      "name": "Intel Core i3-4005U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-4010u",
+      "name": "Intel Core i3-4010U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-4030u",
+      "name": "Intel Core i3-4030U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-4200u",
+      "name": "Intel Core i5-4200U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-4210u",
+      "name": "Intel Core i5-4210U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-4300u",
+      "name": "Intel Core i5-4300U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-4200m",
+      "name": "Intel Core i5-4200M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-4210m",
+      "name": "Intel Core i5-4210M",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-4500u",
+      "name": "Intel Core i7-4500U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-4510u",
+      "name": "Intel Core i7-4510U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-4600u",
+      "name": "Intel Core i7-4600U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-4700hq",
+      "name": "Intel Core i7-4700HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4702hq",
+      "name": "Intel Core i7-4702HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4710hq",
+      "name": "Intel Core i7-4710HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-4720hq",
+      "name": "Intel Core i7-4720HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 4,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i5-5250u",
+      "name": "Intel Core i5-5250U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-5550u",
+      "name": "Intel Core i7-5550U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 5,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-6006u",
+      "name": "Intel Core i3-6006U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-6100u",
+      "name": "Intel Core i3-6100U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-6200u",
+      "name": "Intel Core i5-6200U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-6300u",
+      "name": "Intel Core i5-6300U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-6500t",
+      "name": "Intel Core i5-6500T",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6500u",
+      "name": "Intel Core i7-6500U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-6600u",
+      "name": "Intel Core i7-6600U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-6700hq",
+      "name": "Intel Core i7-6700HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-6820hq",
+      "name": "Intel Core i7-6820HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 6,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i3-7100u",
+      "name": "Intel Core i3-7100U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-7130u",
+      "name": "Intel Core i3-7130U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-7200u",
+      "name": "Intel Core i5-7200U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-7300u",
+      "name": "Intel Core i5-7300U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-7300hq",
+      "name": "Intel Core i5-7300HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7500u",
+      "name": "Intel Core i7-7500U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-7600u",
+      "name": "Intel Core i7-7600U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-7700hq",
+      "name": "Intel Core i7-7700HQ",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-core-i7-7820hk",
+      "name": "Intel Core i7-7820HK",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 7,
+      "year": 2017,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-8109u",
+      "name": "Intel Core i3-8109U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-8130u",
+      "name": "Intel Core i3-8130U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-8250u",
+      "name": "Intel Core i5-8250U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-8265u",
+      "name": "Intel Core i5-8265U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-8300h",
+      "name": "Intel Core i5-8300H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-8550u",
+      "name": "Intel Core i7-8550U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-8565u",
+      "name": "Intel Core i7-8565U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-8750h",
+      "name": "Intel Core i7-8750H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-8950hk",
+      "name": "Intel Core i9-8950HK",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 8,
+      "year": 2018,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-9300h",
+      "name": "Intel Core i5-9300H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2019,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-9400h",
+      "name": "Intel Core i5-9400H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2019,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-9750h",
+      "name": "Intel Core i7-9750H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2019,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-9850h",
+      "name": "Intel Core i7-9850H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 9,
+      "year": 2019,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-9880h",
+      "name": "Intel Core i9-9880H",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2019,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-9980hk",
+      "name": "Intel Core i9-9980HK",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 9,
+      "year": 2019,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-10110u",
+      "name": "Intel Core i3-10110U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-10210u",
+      "name": "Intel Core i5-10210U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-10300h",
+      "name": "Intel Core i5-10300H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-1035g1",
+      "name": "Intel Core i5-1035G1",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-10510u",
+      "name": "Intel Core i7-10510U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-10750h",
+      "name": "Intel Core i7-10750H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-10870h",
+      "name": "Intel Core i7-10870H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-1065g7",
+      "name": "Intel Core i7-1065G7",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-10885h",
+      "name": "Intel Core i9-10885H",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 10,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-1115g4",
+      "name": "Intel Core i3-1115G4",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-1135g7",
+      "name": "Intel Core i5-1135G7",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-11260h",
+      "name": "Intel Core i5-11260H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-1165g7",
+      "name": "Intel Core i7-1165G7",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-11370h",
+      "name": "Intel Core i7-11370H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-11980hk",
+      "name": "Intel Core i9-11980HK",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 11,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i3-1215u",
+      "name": "Intel Core i3-1215U",
+      "brand": "intel",
+      "cores": 2,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-1235u",
+      "name": "Intel Core i5-1235U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-12500h",
+      "name": "Intel Core i5-12500H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-1240p",
+      "name": "Intel Core i5-1240P",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-1255u",
+      "name": "Intel Core i7-1255U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-1260p",
+      "name": "Intel Core i7-1260P",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-12900hk",
+      "name": "Intel Core i9-12900HK",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-12950hx",
+      "name": "Intel Core i9-12950HX",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 12,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-1335u",
+      "name": "Intel Core i5-1335U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-13420h",
+      "name": "Intel Core i5-13420H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-1340p",
+      "name": "Intel Core i5-1340P",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-1355u",
+      "name": "Intel Core i7-1355U",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-13620h",
+      "name": "Intel Core i7-13620H",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i7-1360p",
+      "name": "Intel Core i7-1360P",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-13950hx",
+      "name": "Intel Core i9-13950HX",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i9-13980hx",
+      "name": "Intel Core i9-13980HX",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 13,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-i5-14500hx",
+      "name": "Intel Core i5-14500HX",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-5-125u",
+      "name": "Intel Core Ultra 5 125U",
+      "brand": "intel",
+      "cores": 12,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-5-135u",
+      "name": "Intel Core Ultra 5 135U",
+      "brand": "intel",
+      "cores": 12,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-5-125h",
+      "name": "Intel Core Ultra 5 125H",
+      "brand": "intel",
+      "cores": 14,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-5-135h",
+      "name": "Intel Core Ultra 5 135H",
+      "brand": "intel",
+      "cores": 14,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-7-155u",
+      "name": "Intel Core Ultra 7 155U",
+      "brand": "intel",
+      "cores": 12,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-7-165u",
+      "name": "Intel Core Ultra 7 165U",
+      "brand": "intel",
+      "cores": 12,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-7-155h",
+      "name": "Intel Core Ultra 7 155H",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-7-165h",
+      "name": "Intel Core Ultra 7 165H",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-9-185h",
+      "name": "Intel Core Ultra 9 185H",
+      "brand": "intel",
+      "cores": 16,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-9-185hx",
+      "name": "Intel Core Ultra 9 185HX",
+      "brand": "intel",
+      "cores": 24,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-7-256v",
+      "name": "Intel Core Ultra 7 256V",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-5-226v",
+      "name": "Intel Core Ultra 5 226V",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-7-266v",
+      "name": "Intel Core Ultra 7 266V",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-core-ultra-9-288v",
+      "name": "Intel Core Ultra 9 288V",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 14,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-xeon-e3-1230-v3",
+      "name": "Intel Xeon E3-1230 v3",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 0,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-xeon-e5-2620-v4",
+      "name": "Intel Xeon E5-2620 v4",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 0,
+      "year": 2016,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-xeon-w-2125",
+      "name": "Intel Xeon W-2125",
+      "brand": "intel",
+      "cores": 4,
+      "generation": 0,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "intel-xeon-w-11855m",
+      "name": "Intel Xeon W-11855M",
+      "brand": "intel",
+      "cores": 6,
+      "generation": 0,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-xeon-w-11955m",
+      "name": "Intel Xeon W-11955M",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 0,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "intel-xeon-w-12955m",
+      "name": "Intel Xeon W-12955M",
+      "brand": "intel",
+      "cores": 8,
+      "generation": 0,
+      "year": 2022,
+      "is_desktop": false
+    }
+  ],
+  "amd": [
+    {
+      "id": "amd-fx-4100",
+      "name": "AMD FX-4100",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2011,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-4300",
+      "name": "AMD FX-4300",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-6300",
+      "name": "AMD FX-6300",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-6350",
+      "name": "AMD FX-6350",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-8150",
+      "name": "AMD FX-8150",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2011,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-8300",
+      "name": "AMD FX-8300",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-8320",
+      "name": "AMD FX-8320",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-8350",
+      "name": "AMD FX-8350",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2012,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-8370",
+      "name": "AMD FX-8370",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2014,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-fx-9590",
+      "name": "AMD FX-9590",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2013,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-phenom-ii-x4-965",
+      "name": "AMD Phenom II X4 965",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2010,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-phenom-ii-x6-1090t",
+      "name": "AMD Phenom II X6 1090T",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2010,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-athlon-x4-840",
+      "name": "AMD Athlon X4 840",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2014,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-athlon-x4-880k",
+      "name": "AMD Athlon X4 880K",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2015,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-1920x",
+      "name": "AMD Threadripper 1920X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-1950x",
+      "name": "AMD Threadripper 1950X",
+      "brand": "amd",
+      "cores": 16,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-2920x",
+      "name": "AMD Threadripper 2920X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-2950x",
+      "name": "AMD Threadripper 2950X",
+      "brand": "amd",
+      "cores": 16,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-3960x",
+      "name": "AMD Threadripper 3960X",
+      "brand": "amd",
+      "cores": 24,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-3970x",
+      "name": "AMD Threadripper 3970X",
+      "brand": "amd",
+      "cores": 32,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-3990x",
+      "name": "AMD Threadripper 3990X",
+      "brand": "amd",
+      "cores": 64,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-threadripper-pro-5965wx",
+      "name": "AMD Threadripper PRO 5965WX",
+      "brand": "amd",
+      "cores": 24,
+      "year": 2021,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-1200",
+      "name": "AMD Ryzen 3 1200",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-1300x",
+      "name": "AMD Ryzen 3 1300X",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-1400",
+      "name": "AMD Ryzen 5 1400",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-1500x",
+      "name": "AMD Ryzen 5 1500X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-1600",
+      "name": "AMD Ryzen 5 1600",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-1600x",
+      "name": "AMD Ryzen 5 1600X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-1700",
+      "name": "AMD Ryzen 7 1700",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-1700x",
+      "name": "AMD Ryzen 7 1700X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-1800x",
+      "name": "AMD Ryzen 7 1800X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2017,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-2200g",
+      "name": "AMD Ryzen 3 2200G",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-2300x",
+      "name": "AMD Ryzen 3 2300X",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-2400g",
+      "name": "AMD Ryzen 5 2400G",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-2600",
+      "name": "AMD Ryzen 5 2600",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-2600x",
+      "name": "AMD Ryzen 5 2600X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-2700",
+      "name": "AMD Ryzen 7 2700",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-2700x",
+      "name": "AMD Ryzen 7 2700X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2018,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-3100",
+      "name": "AMD Ryzen 3 3100",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-3300x",
+      "name": "AMD Ryzen 3 3300X",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-3500x",
+      "name": "AMD Ryzen 5 3500X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-3600",
+      "name": "AMD Ryzen 5 3600",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-3600x",
+      "name": "AMD Ryzen 5 3600X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-3600xt",
+      "name": "AMD Ryzen 5 3600XT",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-3700x",
+      "name": "AMD Ryzen 7 3700X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-3800x",
+      "name": "AMD Ryzen 7 3800X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-3800xt",
+      "name": "AMD Ryzen 7 3800XT",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-3900x",
+      "name": "AMD Ryzen 9 3900X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-3900xt",
+      "name": "AMD Ryzen 9 3900XT",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-3950x",
+      "name": "AMD Ryzen 9 3950X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-4100",
+      "name": "AMD Ryzen 3 4100",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-4300g",
+      "name": "AMD Ryzen 3 4300G",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-4500",
+      "name": "AMD Ryzen 5 4500",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-4600g",
+      "name": "AMD Ryzen 5 4600G",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-4650g",
+      "name": "AMD Ryzen 5 4650G",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-4700g",
+      "name": "AMD Ryzen 7 4700G",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-4750g",
+      "name": "AMD Ryzen 7 4750G",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-5300g",
+      "name": "AMD Ryzen 3 5300G",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-5500",
+      "name": "AMD Ryzen 5 5500",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-5600",
+      "name": "AMD Ryzen 5 5600",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-5600g",
+      "name": "AMD Ryzen 5 5600G",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-5600x",
+      "name": "AMD Ryzen 5 5600X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-5600x3d",
+      "name": "AMD Ryzen 5 5600X3D",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-5700g",
+      "name": "AMD Ryzen 7 5700G",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-5700x",
+      "name": "AMD Ryzen 7 5700X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-5800x",
+      "name": "AMD Ryzen 7 5800X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-5800x3d",
+      "name": "AMD Ryzen 7 5800X3D",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-5800",
+      "name": "AMD Ryzen 7 5800",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-5900x",
+      "name": "AMD Ryzen 9 5900X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-5900",
+      "name": "AMD Ryzen 9 5900",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-5950x",
+      "name": "AMD Ryzen 9 5950X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2020,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-6600h",
+      "name": "AMD Ryzen 5 6600H",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-6600u",
+      "name": "AMD Ryzen 5 6600U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-6800h",
+      "name": "AMD Ryzen 7 6800H",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-6800u",
+      "name": "AMD Ryzen 7 6800U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-6900hx",
+      "name": "AMD Ryzen 9 6900HX",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-6900hs",
+      "name": "AMD Ryzen 9 6900HS",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-7600",
+      "name": "AMD Ryzen 5 7600",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-7600x",
+      "name": "AMD Ryzen 5 7600X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-7700",
+      "name": "AMD Ryzen 7 7700",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-7700x",
+      "name": "AMD Ryzen 7 7700X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-7900",
+      "name": "AMD Ryzen 9 7900",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-7900x",
+      "name": "AMD Ryzen 9 7900X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-7900x3d",
+      "name": "AMD Ryzen 9 7900X3D",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-7950x",
+      "name": "AMD Ryzen 9 7950X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-7950x3d",
+      "name": "AMD Ryzen 9 7950X3D",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2022,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-8500g",
+      "name": "AMD Ryzen 5 8500G",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-8600g",
+      "name": "AMD Ryzen 5 8600G",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-8700g",
+      "name": "AMD Ryzen 7 8700G",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-8700f",
+      "name": "AMD Ryzen 7 8700F",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-8900g",
+      "name": "AMD Ryzen 9 8900G",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-5-9600x",
+      "name": "AMD Ryzen 5 9600X",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-7-9700x",
+      "name": "AMD Ryzen 7 9700X",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-9900x",
+      "name": "AMD Ryzen 9 9900X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-9-9950x",
+      "name": "AMD Ryzen 9 9950X",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2024,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-ryzen-3-4300u",
+      "name": "AMD Ryzen 3 4300U",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-4500u",
+      "name": "AMD Ryzen 5 4500U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-4600u",
+      "name": "AMD Ryzen 5 4600U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-4700u",
+      "name": "AMD Ryzen 7 4700U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-4800u",
+      "name": "AMD Ryzen 7 4800U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-4900u",
+      "name": "AMD Ryzen 9 4900U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2020,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-3-5300u",
+      "name": "AMD Ryzen 3 5300U",
+      "brand": "amd",
+      "cores": 4,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-5500u",
+      "name": "AMD Ryzen 5 5500U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-5600u",
+      "name": "AMD Ryzen 5 5600U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-5700u",
+      "name": "AMD Ryzen 7 5700U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-5800u",
+      "name": "AMD Ryzen 7 5800U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-5900u",
+      "name": "AMD Ryzen 9 5900U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-5600h",
+      "name": "AMD Ryzen 5 5600H",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-5800h",
+      "name": "AMD Ryzen 7 5800H",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-5900hx",
+      "name": "AMD Ryzen 9 5900HX",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-5980hx",
+      "name": "AMD Ryzen 9 5980HX",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2021,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-6980hx",
+      "name": "AMD Ryzen 9 6980HX",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2022,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-7530u",
+      "name": "AMD Ryzen 5 7530U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-7540u",
+      "name": "AMD Ryzen 5 7540U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-7535h",
+      "name": "AMD Ryzen 5 7535H",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-7545u",
+      "name": "AMD Ryzen 5 7545U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-7730u",
+      "name": "AMD Ryzen 7 7730U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-7745hx",
+      "name": "AMD Ryzen 7 7745HX",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-7940hs",
+      "name": "AMD Ryzen 9 7940HS",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-7945hx",
+      "name": "AMD Ryzen 9 7945HX",
+      "brand": "amd",
+      "cores": 16,
+      "year": 2023,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-8540u",
+      "name": "AMD Ryzen 5 8540U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-5-8640u",
+      "name": "AMD Ryzen 5 8640U",
+      "brand": "amd",
+      "cores": 6,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-8840u",
+      "name": "AMD Ryzen 7 8840U",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-7-8845hs",
+      "name": "AMD Ryzen 7 8845HS",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-9-8945hs",
+      "name": "AMD Ryzen 9 8945HS",
+      "brand": "amd",
+      "cores": 8,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-ai-9-hx-370",
+      "name": "AMD Ryzen AI 9 HX 370",
+      "brand": "amd",
+      "cores": 12,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-ryzen-ai-9-365",
+      "name": "AMD Ryzen AI 9 365",
+      "brand": "amd",
+      "cores": 10,
+      "year": 2024,
+      "is_desktop": false
+    },
+    {
+      "id": "amd-epyc-7302",
+      "name": "AMD EPYC 7302",
+      "brand": "amd",
+      "cores": 16,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-epyc-7502",
+      "name": "AMD EPYC 7502",
+      "brand": "amd",
+      "cores": 32,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-epyc-7702",
+      "name": "AMD EPYC 7702",
+      "brand": "amd",
+      "cores": 64,
+      "year": 2019,
+      "is_desktop": true
+    },
+    {
+      "id": "amd-epyc-7763",
+      "name": "AMD EPYC 7763",
+      "brand": "amd",
+      "cores": 64,
+      "year": 2021,
+      "is_desktop": true
+    }
+  ]
+}

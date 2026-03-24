@@ -1,0 +1,135 @@
+LLM Compass - Hardware Database Expansion Request (Simplified)
+📋 Plain Text Request
+I need to significantly expand the hardware database in LLM Compass. Currently, the selection is too small. The app needs to include hardware from 2012 to present.
+
+🔴 The Problem
+Right now, the database only has a few items. Real users have thousands of possible hardware combinations. If their exact CPU/GPU/laptop isn't in the database, the app cannot help them properly.
+
+📊 What I Need
+CPUs - Need MUCH more:
+Intel:
+
+Core i3, i5, i7, i9 (1st gen through 14th gen)
+
+Include all models from 2012-2024
+
+Examples: i7-2600K, i5-4570, i9-9900K, i7-13700K
+
+AMD:
+
+Ryzen 1000 through 9000 series
+
+Older FX series, Phenom, Athlon
+
+Examples: FX-8350, Ryzen 5 1600, Ryzen 7 5800X, Ryzen 9 7950X
+
+Target: 500+ CPUs total
+
+GPUs - Need MUCH more:
+NVIDIA:
+
+GTX 600, 700, 900, 1000 series
+
+RTX 2000, 3000, 4000 series
+
+Examples: GTX 660, GTX 970, GTX 1080 Ti, RTX 2060, RTX 3070, RTX 4090
+
+AMD:
+
+Radeon HD 7000, R9 200/300, RX 400/500
+
+RX Vega, RX 5000, 6000, 7000 series
+
+Examples: HD 7950, R9 290X, RX 580, RX Vega 64, RX 6600 XT, RX 7900 XTX
+
+Target: 600+ GPUs total
+
+Laptops - Need A LOT more:
+Every major laptop from 2012-2024:
+
+Dell:
+
+XPS (13, 15, 17) all years
+
+Latitude (5000, 7000 series)
+
+Inspiron (all models)
+
+Precision workstations
+
+G Series gaming
+
+HP:
+
+Spectre x360
+
+Envy
+
+Pavilion
+
+EliteBook
+
+Omen gaming
+
+Lenovo:
+
+ThinkPad (T series, X series, P series)
+
+Legion gaming
+
+IdeaPad
+
+Yoga
+
+Apple:
+
+MacBook Pro (13, 14, 16 inch) 2012-2024
+
+MacBook Air 2012-2024
+
+ASUS:
+
+ROG gaming (Zephyrus, Strix)
+
+ZenBook
+
+TUF
+
+VivoBook
+
+Acer:
+
+Predator gaming
+
+Swift
+
+Aspire
+
+Nitro
+
+MSI:
+
+Gaming laptops (all models)
+
+Modern series
+
+Creator series
+
+Others:
+
+Razer Blade
+
+Microsoft Surface
+
+Samsung Galaxy Books
+
+LG Gram
+
+Target: 5,000+ laptops minimum (ideally 10,000+)
+
+📅 Year Coverage:
+Year Range	Must Include
+2012-2015	Ivy Bridge, Haswell, GTX 600/700, Radeon HD 7000
+2016-2018	Skylake, Kaby Lake, GTX 1000, RX 400/500
+2019-2021	Coffee Lake, Zen 2/3, RTX 2000/3000, RX 5000/6000
+2022-2024	Alder/Raptor Lake, Zen 4, RTX 4000, RX 7000

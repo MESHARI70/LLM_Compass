@@ -1,0 +1,216 @@
+1️⃣ app.py – Main Application
+from flask import Flask, render_template, request, jsonify, session
+import json
+from utils.model_matcher import find_best_models
+
+app = Flask(__name__)
+app.secret_key = 'modelmatch-secret-key-change-this'
+
+def load_json_data(filename):
+    with open(f'data/{filename}', 'r') as f:
+        return json.load(f)
+
+@app.route('/')
+def index():
+    return render_template('index.html')
+
+@app.route('/hardware')
+def hardware():
+    return render_template('hardware.html')
+
+@app.route('/api/search-laptop', methods=['POST'])
+def search_laptop():
+    query = request.json.get('query', '')
+    laptops_db = load_json_data('laptops_db.json')
+
+    results = []
+    for laptop in laptops_db:
+        if query.lower() in laptop['name'].lower():
+            results.append(laptop)
+
+    return jsonify(results[:10])
+
+@app.route('/api/manual-hardware', methods=['POST'])
+def manual_hardware():
+    specs = request.json
+    session['hardware_specs'] = specs
+    return jsonify({'status': 'success'})
+
+@app.route('/interests')
+def interests():
+    return render_template('interests.html')
+
+@app.route('/api/analyze', methods=['POST'])
+def analyze():
+    interests = request.json.get('interests', [])
+    hardware_specs = session.get('hardware_specs', {})
+
+    models_db = load_json_data('models_db.json')
+    recommendations = find_best_models(hardware_specs, interests, models_db)
+    return jsonify(recommendations)
+
+@app.route('/results')
+def results():
+    return render_template('results.html')
+
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000, debug=True)
+2️⃣ utils/model_matcher.py – Matching Algorithm
+def find_best_models(hardware_specs, interests, models_db):
+    scored_models = []
+
+    for model in models_db:
+        score = 0
+        reasons = []
+
+        # Hardware compatibility 60%
+        hw_score, hw_reasons = check_hardware_compatibility(hardware_specs, model)
+        score += hw_score * 0.6
+
+        # Interests match 40%
+        int_score, int_reasons = check_interests_match(interests, model)
+        score += int_score * 0.4
+
+        reasons = hw_reasons + int_reasons
+        scored_models.append({
+            'name': model['name'],
+            'score': round(score, 1),
+            'reasons': reasons[:3],
+            'download_url': model.get('download_url', '#')
+        })
+
+    scored_models.sort(key=lambda x: x['score'], reverse=True)
+    return scored_models[:3]
+
+def check_hardware_compatibility(specs, model):
+    score = 0
+    reasons = []
+
+    required_ram = model.get('requirements', {}).get('ram_gb', 8)
+    if specs.get('ram_gb', 0) >= required_ram:
+        score += 40
+        reasons.append(f"✅ RAM meets requirement ({required_ram}GB)")
+    else:
+        reasons.append(f"⚠️ RAM below requirement ({required_ram}GB)")
+
+    if model.get('requirements', {}).get('needs_gpu', False):
+        required_vram = model.get('requirements', {}).get('vram_gb', 4)
+        if specs.get('vram_gb', 0) >= required_vram:
+            score += 30
+            reasons.append(f"✅ VRAM sufficient ({required_vram}GB)")
+
+    cpu_pref = model.get('requirements', {}).get('preferred_cpu', 'any').lower()
+    if specs.get('cpu_brand', '').lower() in cpu_pref:
+        score += 20
+        reasons.append(f"✅ CPU compatible")
+
+    return min(score, 100), reasons
+
+def check_interests_match(interests, model):
+    score = 0
+    reasons = []
+
+    categories = {
+        'arabic': 30,
+        'programming': 25,
+        'translation': 20,
+        'chat': 15,
+        'documents': 10
+    }
+
+    for interest in interests:
+        if interest.lower() in model.get('capabilities', []):
+            score += categories.get(interest.lower(), 0)
+            reasons.append(f"✅ Excellent for {interest}")
+
+    return min(score, 100), reasons
+3️⃣ utils/db_updater.py – Automatic Database Updates
+import requests, json, schedule, time
+from datetime import datetime
+
+class ModelDatabaseUpdater:
+    def fetch_huggingface(self):
+        try:
+            r = requests.get('https://huggingface.co/api/models?sort=downloads&limit=50')
+            if r.status_code == 200:
+                return r.json()
+        except: return []
+        return []
+
+    def fetch_ollama(self):
+        try:
+            r = requests.get('https://ollama.com/api/models')
+            if r.status_code == 200:
+                return r.json()
+        except: return []
+        return []
+
+    def merge_models(self):
+        merged = {}
+        for m in self.fetch_ollama():
+            merged[m['name']] = m
+        for m in self.fetch_huggingface():
+            if m['modelId'] not in merged:
+                merged[m['modelId']] = m
+        return list(merged.values())
+
+    def update_database(self):
+        print(f"[{datetime.now()}] Updating DB...")
+        models = self.merge_models()
+        with open('data/models_db.json', 'w') as f:
+            json.dump(models, f, indent=2)
+        print(f"[{datetime.now()}] Updated {len(models)} models")
+
+def start_scheduler():
+    updater = ModelDatabaseUpdater()
+    updater.update_database()
+    schedule.every().monday.at("03:00").do(updater.update_database)
+    while True:
+        schedule.run_pending()
+        time.sleep(3600)
+
+if __name__ == "__main__":
+    start_scheduler()
+4️⃣ requirements.txt
+flask==2.3.5
+requests==2.32.0
+schedule==1.2.0
+5️⃣ GitHub Actions Workflow – .github/workflows/update-db.yml
+name: Update Model Database
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: 3.10
+      - name: Install dependencies
+        run: pip install requests schedule
+      - name: Run updater
+        run: python utils/db_updater.py
+      - name: Commit changes
+        run: |
+          git config user.email "action@github.com"
+          git config user.name "GitHub Action"
+          git add data/models_db.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update model DB"
+          git push
+6️⃣ Deployment on Replit
+
+Fork or upload repository to Replit.
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run the app:
+
+python app.py

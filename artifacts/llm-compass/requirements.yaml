@@ -1,0 +1,11 @@
+packages:
+  "framer-motion": "Smooth transitions and micro-animations for the wizard flow"
+  "use-debounce": "Debouncing laptop search API calls"
+  "clsx": "Utility for conditionally joining class names"
+  "tailwind-merge": "Utility to smartly merge Tailwind classes"
+
+images: []
+
+notes:
+  - "Using IDE-style dark theme as requested (GitHub Dark / PyCharm inspired)"
+  - "Importing generated React Query hooks from @workspace/api-client-react"

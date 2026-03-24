@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "LLM Compass"
+version = "1.0.0"
+id = "artifacts/llm-compass"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 25543
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/llm-compass run dev"
+
+[services.env]
+PORT = "25543"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/llm-compass", "run", "build"]
+publicDir = "artifacts/llm-compass/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
